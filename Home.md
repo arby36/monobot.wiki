@@ -1,7 +1,11 @@
-# Welcome to the monobotdiscordbot wiki!
+# Welcome to the MonoBot wiki!
 Here you can find the documentation on how to use Monobot!
 
 **Running instructions on readme.md**
+
+Wiki Version: Development (Stuff may not be documented)
+
+Bot Version: 0.0.3
 
 ## Features of MonoBot
 
