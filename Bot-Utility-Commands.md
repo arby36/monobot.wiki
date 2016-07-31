@@ -26,6 +26,12 @@ Tests bot latency, displays ping message in same channel.
 
 Tests bot latency, displays ping message in DM with the bot.
 
+### Channel Logs
+
+`&channellogs`
+
+Gets the last 25 messages in the channel and displays them plain-text
+
 ### Spam
 
 `&spam`
