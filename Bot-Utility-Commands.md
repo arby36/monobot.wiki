@@ -44,6 +44,14 @@ Mutes all users on the server
 
 Generates a new 25 min invite
 
+### Eval
+
+`&eval <password> <code, library: Discord.js, Language: JS>
+
+Runs the supplied code, password is hardcoded, default password: ontaskspicy1234,
+
+message must be sent in DM with MonoBot.
+
 ### Notes
 
 * Some features require the rank "jsAdmin", where posted.
