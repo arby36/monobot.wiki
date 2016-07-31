@@ -3,7 +3,7 @@ Here you can find the documentation on how to use Monobot!
 
 **Running instructions on readme.md**
 
-Wiki Version: Development (Stuff may not be documented)
+Wiki Version: 0.0.2 Development (Stuff may not be documented)
 
 Bot Version: 0.0.3
 
@@ -27,7 +27,7 @@ Bot Version: 0.0.3
 
 - Start and End Vote
 
-* ### Native Control Panel and Node.js Console Commands
+* ### Native Control Panel (Coming soon!) and Node.js Console Commands
 
 - Send Message
 
