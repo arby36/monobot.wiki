@@ -46,7 +46,7 @@ Generates a new 25 min invite
 
 ### Eval
 
-`&eval <password> <code, library: Discord.js, Language: JS>
+`&eval <password> <code, library: Discord.js, Language: JS>`
 
 Runs the supplied code, password is hardcoded, default password: ontaskspicy1234,
 
