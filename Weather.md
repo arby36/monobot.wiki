@@ -8,11 +8,11 @@ You may want to get a free API key and implement it into your code, for faster r
 
 ### Temperature
 
-*&weather* `temp_f <Zip Code>
+*&weather* `temp_f <Zip Code>`
 
 Gets the temperature in Fahrenheit for the zip code
 
-*&weather* `temp_c <Zip Code>
+*&weather* `temp_c <Zip Code>`
 
 Gets the temperature in Celsius (Metric) for the zip code
 
@@ -28,6 +28,6 @@ Gets the forecast in a TTS message
 
 ### Station
 
-*&weather* `station <Zip Code>
+*&weather* `station <Zip Code>`
 
 Gets the airport ICAO airport code for the weather station
