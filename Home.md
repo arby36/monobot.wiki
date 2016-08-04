@@ -3,7 +3,7 @@ Here you can find the documentation on how to use Monobot!
 
 **Running instructions on readme.md**
 
-Wiki Version: 0.0.2 Development (Stuff may not be documented)
+Wiki Version: 0.0.3 (Wiki is more up-to-date than git-repo, features may not be in bot)
 
 Bot Version: 0.0.3
 
