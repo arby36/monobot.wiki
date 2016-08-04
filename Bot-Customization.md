@@ -20,7 +20,7 @@ Sets the bot's circle status to idle (yellow) or online (green)
 
 `&starttyping`
 
-Sets the bot as typing in a hardcoded channel. Working on the channel to be dynamic.
+Sets the bot as typing in the channel the message was sent in.
 
 `&stoptyping`
 
