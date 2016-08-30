@@ -10,11 +10,11 @@ Displays information about the bot
 
 Displays a mini-documentation on some bot commands
 
-### Kill Task (Unstable)
+### Kill Task (Deprecated)
 
 `&killtask`
 
-Logs out the bot, still very buggy, requires rank "jsAdmin"
+Logs out the bot, deprecated in 0.0.5
 
 ### Ping and PM/DM Ping
 
@@ -38,17 +38,17 @@ Gets the last 25 messages in the channel and displays them plain-text
 
 Gets the message across, requires rank "jsAdmin"
 
-### Mute All (Development, not yet implemented)
+### Mute All
 
 `&muteall`
 
-Mutes all users on the server
+See section in Moderation Commands
 
 ### Invite Generator
 
 `&newinvite`
 
-Generates a new 25 min invite
+Generates a new 24 hour invite
 
 ### Eval
 
