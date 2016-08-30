@@ -28,9 +28,9 @@ Tests bot latency, displays ping message in DM with the bot.
 
 ### Channel Logs
 
-`&channellogs`
+`&channellogs <Number>`
 
-Gets the last 25 messages in the channel and displays them plain-text
+Gets the requested number of messages in the channel and displays them plain-text, still very buggy.
 
 ### Spam
 
@@ -50,13 +50,11 @@ See section in Moderation Commands
 
 Generates a new 24 hour invite
 
-### Eval
+### Eval (Deprecated)
 
 `&eval <password> <code, library: Discord.js, Language: JS>`
 
-Runs the supplied code, password is hardcoded, default password: ontaskspicy1234,
-
-message must be sent in DM with MonoBot.
+Executed the code as Javascript, deprecated in 0.0.5
 
 ### Notes
 
