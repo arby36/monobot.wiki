@@ -16,6 +16,14 @@ Bans the mentioned user
 
 Server-Mutes the mentioned user
 
+### Mute All
+
+`&muteall`
+
+Server-Mutes all members connect to a voice channel. 
+
+They can unmute themselves, if they have the perms to do so.
+
 ### Deafen Member
 
 `&deafenmember <mention user>`
