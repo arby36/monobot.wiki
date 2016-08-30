@@ -31,3 +31,9 @@ Gets the forecast in a TTS message
 *&weather* `station <Zip Code>`
 
 Gets the airport ICAO airport code for the weather station
+
+## Alerts
+
+`&alerts <City> <State Postal Code>`
+
+Gets the first alert for the requested city, still buggy.
