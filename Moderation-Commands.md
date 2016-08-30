@@ -38,6 +38,6 @@ Reports the mentioned user to the Server-Owner in DM
 
 ### Notes
 
-* Ban and Kick commands require the rank "jsAdmin"
+* Ban, Kick, and Mute All commands require the rank "jsAdmin"
 
 * Some of the features are still buggy.
