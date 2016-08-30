@@ -26,6 +26,12 @@ Tests bot latency, displays ping message in same channel.
 
 Tests bot latency, displays ping message in DM with the bot.
 
+### Announce
+
+`&announce <message>`
+
+Sends a message in PM to all the users in the server, requires rank "jsAdmin"
+
 ### Channel Logs
 
 `&channellogs <Number>`
