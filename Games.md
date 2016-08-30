@@ -8,7 +8,9 @@ Runs an algorithm, you either lose or get a prize
 
 Gets various stats about the game
 
-## Wikipedia Challenge
+## Wikipedia Challenge (Being worked on)
+
+**This feature is being improved, it will be re-released in 0.0.5. Right now it is buggy.**
 
 Overview: Start on one Wikipedia Page, and get to another using only links. 
 
